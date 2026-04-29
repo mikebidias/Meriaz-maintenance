@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meriaz - En maintenance</title>
+    <link rel="icon" type="image/png" href="logo-onglet.png">
+    <!-- Lien vers la feuille de style externe -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header fixe avec logo -->
+    <header class="fixed-header">
+        <div class="logo">
+            <!-- ⚠️ CHANGEZ ICI LE LOGO (voir explications plus bas) -->
+            <img src="logo.png" alt="Meriaz" id="site-logo">
+        </div>
+    </header>
+
+    <div class="page">
+        <div class="content">
+            <!-- Titres principaux -->
+            <h1>En maintenance</h1>
+            <div class="subtitle-main">Bientôt de retour</div>
+            <div class="subtitle-eng">Coming Soon</div>
+
+            <!-- Barre de progression animation -->
+            <div class="progress-bar" aria-label="Chargement de la maintenance en cours"></div>
+
+            <!-- Carte message + formulaire -->
+            <div class="card">
+                <p>
+                    Nous améliorons notre plateforme pour vous offrir une meilleure expérience. Revenez très bientôt.<br>
+                    En attendant, vous pouvez nous fournir vos informations afin d'être notifié lorsque notre plateforme est prête&nbsp;:
+                </p>
+
+                <form id="maintenance-form">
+                    <div class="form-group">
+                        <label for="name">Nom complet <span class="required-star">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="Ex : Jean Dupont" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Numéro de téléphone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Ex : +237 6 12 34 56 78">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Adresse email <span class="required-star">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="vous@exemple.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Entreprise</label>
+                        <input type="text" id="company" name="company" placeholder="Nom de votre entreprise">
+                    </div>
+                    <div class="form-group">
+                        <label for="need">Besoin principal</label>
+                        <select id="need" name="need">
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="site-web">Site Internet</option>
+                            <option value="erp-saas">ERP / SaaS</option>
+                            <option value="ia-automatisation">IA & Automatisation</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="budget">Budget envisagé</label>
+                        <select id="budget" name="budget">
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="30k-100k">30 000 - 100 000 XAF</option>
+                            <option value="100k-500k">100 000 - 500 000 XAF</option>
+                            <option value="500k-1M">500 000 - 1 000 000 XAF</option>
+                            <option value="1M+">Plus de 1 000 000 XAF</option>
+                            <option value="non-defini">Pas encore défini</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        Être notifié de la réouverture
+                    </button>
+                </form>
+
+                <a href="https://cal.com/vireel/meriaz" target="_blank" rel="noopener" class="diagnostic-link">
+                    📅 Vous pouvez aussi prendre un <span>rendez-vous diagnostic</span> dès maintenant
+                </a>
+            </div>
+
+            <!-- Pied de page -->
+            <div class="footer">
+                <a href="mailto:contact@meriaz.com" class="contact-email">✉️ contact@meriaz.com</a>
+                <div class="copyright">© 2025 Meriaz — Votre partenaire technologique</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lien vers le fichier JavaScript externe -->
+    <script src="script.js"></script>
+</body>
+</html>
